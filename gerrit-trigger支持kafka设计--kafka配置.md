@@ -2,26 +2,21 @@
 ### GROUP_ID_CONFIG = "group.id";
 ` "A unique string that identifies the consumer group this consumer belongs to. This property is required if the consumer uses either the group management functionality by using <code>subscribe(topic)</code> or the Kafka-based offset management strategy."`
 
-    /**
-     * <code>group.instance.id</code>
-     */
-    public static final String GROUP_INSTANCE_ID_CONFIG = "group.instance.id";
-    private static final String GROUP_INSTANCE_ID_DOC = "A unique identifier of the consumer instance provided by end user. " +
+### GROUP_INSTANCE_ID_CONFIG = "group.instance.id";
+` "A unique identifier of the consumer instance provided by end user. " +
             "Only non-empty strings are permitted. If set, the consumer is treated as a static member, " +
             "which means that only one instance with this ID is allowed in the consumer group at any time. " +
             "This can be used in combination with a larger session timeout to avoid group rebalances caused by transient unavailability " +
-            "(e.g. process restarts). If not set, the consumer will join the group as a dynamic member, which is the traditional behavior.";
+            "(e.g. process restarts). If not set, the consumer will join the group as a dynamic member, which is the traditional behavior."`
 
-    /** <code>max.poll.records</code> */
-    public static final String MAX_POLL_RECORDS_CONFIG = "max.poll.records";
-    private static final String MAX_POLL_RECORDS_DOC = "The maximum number of records returned in a single call to poll().";
+### MAX_POLL_RECORDS_CONFIG = "max.poll.records";
+`"The maximum number of records returned in a single call to poll()."`
 
-    /** <code>max.poll.interval.ms</code> */
-    public static final String MAX_POLL_INTERVAL_MS_CONFIG = "max.poll.interval.ms";
-    private static final String MAX_POLL_INTERVAL_MS_DOC = "The maximum delay between invocations of poll() when using " +
+###  MAX_POLL_INTERVAL_MS_CONFIG = "max.poll.interval.ms";
+`"The maximum delay between invocations of poll() when using " +
             "consumer group management. This places an upper bound on the amount of time that the consumer can be idle " +
             "before fetching more records. If poll() is not called before expiration of this timeout, then the consumer " +
-            "is considered failed and the group will rebalance in order to reassign the partitions to another member. ";
+            "is considered failed and the group will rebalance in order to reassign the partitions to another member. "`
 
     /**
      * <code>session.timeout.ms</code>
